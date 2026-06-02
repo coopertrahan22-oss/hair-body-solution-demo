@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hair & Body Solution | Rochester, MA | (508) 763-9331</title>
+  <meta name="description" content="Rochester's full-service hair and body studio. Haircuts, color, balayage, waxing, facials & more. Book with us at (508) 763-9331.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --sage:#5c7c63;--sage-2:#3d5c44;--terra:#c07a58;--terra-h:#a8624a;
+      --espresso:#2c2424;--taupe:#7a6e6e;--cream:#f8f5ef;--cream-2:#f0ebe3;
+      --white:#ffffff;--border:#e0d8d0;--font:'Inter',-apple-system,sans-serif;
+      --serif:'Playfair Display',Georgia,serif;--max-w:1120px;
+      --shadow:0 2px 20px rgba(44,36,36,.09);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--cream);color:var(--espresso);font-family:var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max-w);margin-inline:auto;padding-inline:24px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 30px;border-radius:50px;font-weight:700;font-size:.92rem;transition:all .2s;cursor:pointer;border:none;font-family:var(--font)}
+    .btn-terra{background:var(--terra);color:#fff}.btn-terra:hover{background:var(--terra-h);transform:translateY(-1px);box-shadow:0 6px 18px rgba(192,122,88,.3)}
+    .btn-sage{background:var(--sage);color:#fff}.btn-sage:hover{background:var(--sage-2)}
+    .btn-ow{border:2px solid rgba(255,255,255,.45);color:#fff;background:transparent}.btn-ow:hover{background:rgba(255,255,255,.1)}
+    .btn-white{background:#fff;color:var(--terra)}.btn-white:hover{background:var(--cream)}
+    .topbar{background:var(--espresso);color:rgba(255,255,255,.65);font-size:.8rem;padding:9px 0}
+    .topbar-inner{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .topbar strong{color:#d4a882}
+    .header{background:var(--cream);border-bottom:2px solid var(--sage);position:sticky;top:0;z-index:100;box-shadow:var(--shadow)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;padding-block:15px;gap:24px}
+    .logo-name{font-family:var(--serif);font-size:1.4rem;font-weight:900;color:var(--espresso);line-height:1.1}
+    .logo-name em{font-style:italic;color:var(--sage)}
+    .logo-sub{font-size:.7rem;font-weight:600;color:var(--taupe);letter-spacing:.1em;text-transform:uppercase;margin-top:3px}
+    .header-nav{display:flex;gap:26px;list-style:none}
+    .header-nav a{font-size:.87rem;font-weight:600;color:var(--taupe)}.header-nav a:hover{color:var(--sage)}
+    .hphone-label{font-size:.68rem;font-weight:600;color:var(--taupe);text-transform:uppercase;letter-spacing:.07em;text-align:right}
+    .hphone-num{font-size:1.3rem;font-weight:900;color:var(--terra);line-height:1.1}
+    @media(max-width:768px){.header-nav{display:none}.hphone-num{font-size:1.1rem}}
+    .hero{background:var(--espresso);color:#fff;padding-block:clamp(64px,10vw,100px);position:relative;overflow:hidden}
+    .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 70% 50%,rgba(192,122,88,.13) 0%,transparent 70%),radial-gradient(ellipse 40% 50% at 10% 80%,rgba(92,124,99,.1) 0%,transparent 60%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1fr 400px;gap:60px;align-items:center;position:relative;z-index:1}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(192,122,88,.18);border:1px solid rgba(192,122,88,.35);color:#e8b49a;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 14px;border-radius:50px;margin-bottom:20px}
+    .hero-headline{font-family:var(--serif);font-size:clamp(2.4rem,5vw,3.8rem);font-weight:900;line-height:1.15;margin-bottom:20px}
+    .hero-headline em{font-style:italic;color:#e8b49a}
+    .hero-sub{font-size:1rem;color:rgba(255,255,255,.7);line-height:1.85;margin-bottom:36px;max-width:500px}
+    .hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+    .hero-trust{display:flex;flex-wrap:wrap;gap:18px}
+    .trust-item{display:flex;align-items:center;gap:8px;font-size:.8rem;color:rgba(255,255,255,.65);font-weight:500}
+    .trust-pip{width:6px;height:6px;background:var(--terra);border-radius:50%;flex-shrink:0}
+    .hero-card{background:var(--cream);border-radius:16px;padding:36px;color:var(--espresso);box-shadow:0 28px 64px rgba(0,0,0,.3)}
+    .hero-card-title{font-family:var(--serif);font-size:1.2rem;font-weight:900;color:var(--espresso);margin-bottom:4px}
+    .hero-card-sub{font-size:.82rem;color:var(--taupe);margin-bottom:22px}
+    .form-row{margin-bottom:14px}
+    .form-row label{display:block;font-size:.72rem;font-weight:700;color:var(--espresso);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+    .form-row input,.form-row select,.form-row textarea{width:100%;border:1.5px solid var(--border);border-radius:8px;padding:11px 14px;font-family:var(--font);font-size:.92rem;color:var(--espresso);background:#fff;outline:none;transition:border-color .2s}
+    .form-row input:focus,.form-row select:focus,.form-row textarea:focus{border-color:var(--sage)}
+    .form-row textarea{height:80px;resize:vertical}
+    .form-note{font-size:.72rem;color:var(--taupe);text-align:center;margin-top:10px}
+    .tagline-strip{background:var(--sage);color:#fff;padding:16px 0;text-align:center}
+    .tagline-strip p{font-family:var(--serif);font-size:1.05rem;font-style:italic;color:rgba(255,255,255,.9)}
+    .wave{display:block;width:100%;line-height:0}.wave svg{display:block;width:100%}
+    .section-py{padding-block:clamp(60px,8vw,96px)}
+    .section-tag{display:inline-flex;align-items:center;gap:8px;color:var(--terra);font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+    .section-tag::before{content:'';display:block;width:22px;height:1.5px;background:var(--terra)}
+    .section-title{font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;color:var(--espresso);line-height:1.2;margin-bottom:16px}
+    .section-title em{font-style:italic;color:var(--terra)}
+    .section-body{color:var(--taupe);font-size:1rem;line-height:1.85;max-width:520px}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+    @media(max-width:900px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.services-grid{grid-template-columns:1fr}}
+    .svc-card{background:var(--cream);border:1.5px solid var(--border);border-radius:14px;padding:28px 24px;transition:all .25s}
+    .svc-card:hover{border-color:var(--sage);box-shadow:0 8px 28px rgba(92,124,99,.12);transform:translateY(-3px)}
+    .svc-icon{font-size:2rem;margin-bottom:14px}
+    .svc-name{font-weight:800;font-size:1rem;color:var(--espresso);margin-bottom:8px}
+    .svc-desc{font-size:.865rem;color:var(--taupe);line-height:1.7}
+    .about-bg{background:var(--cream-2)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+    @media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:40px}}
+    .about-portrait{background:#dde8df;border-radius:20px;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;font-size:7rem;border:2px solid var(--border)}
+    .about-quote{background:var(--white);border-left:3px solid var(--sage);padding:20px 24px;border-radius:0 10px 10px 0;margin-top:24px;font-family:var(--serif);font-style:italic;font-size:.98rem;color:var(--taupe);line-height:1.75}
+    .about-quote cite{display:block;font-style:normal;font-family:var(--font);font-size:.75rem;font-weight:700;color:var(--sage);margin-top:8px;letter-spacing:.05em;text-transform:uppercase}
+    .rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px}
+    @media(max-width:700px){.rev-grid{grid-template-columns:1fr}}
+    .rev-card{background:var(--cream);border:1.5px solid var(--border);border-radius:14px;padding:28px;position:relative}
+    .rev-card::after{content:'"';position:absolute;bottom:12px;right:20px;font-family:var(--serif);font-size:5rem;line-height:1;color:#e8ddd8;pointer-events:none}
+    .rev-stars{color:#f5a623;font-size:.95rem;letter-spacing:2px;margin-bottom:12px}
+    .rev-text{font-size:.92rem;color:var(--espresso);line-height:1.8;font-style:italic;margin-bottom:18px}
+    .rev-author{font-weight:800;font-size:.87rem;color:var(--espresso)}
+    .rev-meta{font-size:.76rem;color:var(--taupe);margin-top:2px}
+    .rev-src{display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid var(--border);padding:3px 9px;border-radius:50px;font-size:.68rem;font-weight:700;color:var(--taupe);margin-top:10px}
+    .cta-sec{background:var(--espresso);color:#fff;padding-block:clamp(48px,7vw,72px);text-align:center;position:relative;overflow:hidden}
+    .cta-sec::before{content:'✂';position:absolute;left:4%;top:50%;transform:translateY(-50%) rotate(-35deg);font-size:9rem;opacity:.04}
+    .cta-sec::after{content:'✂';position:absolute;right:4%;top:50%;transform:translateY(-50%) rotate(145deg);font-size:9rem;opacity:.04}
+    .cta-title{font-family:var(--serif);font-size:clamp(2rem,5vw,3rem);font-weight:900;line-height:1.15;margin-bottom:14px}
+    .cta-title em{font-style:italic;color:#e8b49a}
+    .cta-sub{color:rgba(255,255,255,.65);font-size:1rem;margin-bottom:32px}
+    .cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+    .contact-bg{background:var(--cream-2)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+    @media(max-width:768px){.contact-grid{grid-template-columns:1fr;gap:48px}}
+    .c-item{display:flex;align-items:flex-start;gap:14px;padding:18px 0;border-bottom:1px solid var(--border)}
+    .c-item:last-child{border-bottom:none}
+    .c-icon{width:42px;height:42px;background:var(--sage);color:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+    .c-label{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--taupe);margin-bottom:3px}
+    .c-val{font-size:.95rem;font-weight:600;color:var(--espresso);line-height:1.5}
+    .cf-box{background:#fff;border-radius:16px;padding:36px;box-shadow:var(--shadow);border:1.5px solid var(--border)}
+    .cf-title{font-family:var(--serif);font-size:1.2rem;font-weight:900;color:var(--espresso);margin-bottom:4px}
+    .cf-sub{font-size:.82rem;color:var(--taupe);margin-bottom:22px}
+    .footer{background:var(--espresso);color:rgba(255,255,255,.5);padding-block:44px;text-align:center}
+    .footer-ico{font-size:1.8rem;margin-bottom:10px;opacity:.5}
+    .footer-name{font-family:var(--serif);font-size:1.4rem;font-weight:900;color:#fff;margin-bottom:6px}
+    .footer-name em{font-style:italic;color:#e8b49a}
+    .footer-div{width:40px;height:1.5px;background:var(--terra);margin:14px auto;border-radius:2px}
+    .footer-info{font-size:.82rem;line-height:1.9}
+    .footer-credit{font-size:.7rem;color:rgba(255,255,255,.18);margin-top:16px}
+    .footer-credit a{color:rgba(255,255,255,.28)}
+  </style>
+</head>
+<body>
+<div class="topbar"><div class="container topbar-inner">
+  <span>📍 565 Rounseville Rd, Unit 9, Rochester, MA</span>
+  <span>✂️ <strong>Hair & Body Studio</strong> · Rochester's Full-Service Beauty</span>
+  <span>📞 <strong>(508) 763-9331</strong></span>
+</div></div>
+
+<header class="header"><div class="container header-inner">
+  <div>
+    <div class="logo-name"><em>The Hair</em> & Body Solution</div>
+    <div class="logo-sub">Rochester, MA · Licensed Studio</div>
+  </div>
+  <nav><ul class="header-nav">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <div>
+    <div class="hphone-label">Book Today</div>
+    <a href="tel:5087639331" class="hphone-num">(508) 763-9331</a>
+  </div>
+</div></header>
+
+<section class="hero"><div class="container"><div class="hero-grid">
+  <div>
+    <div class="hero-eyebrow">✦ Rochester's Full-Service Beauty Studio</div>
+    <h1 class="hero-headline">Look Good.<br><em>Feel Good.</em><br>Inside & Out.</h1>
+    <p class="hero-sub">The Hair & Body Solution is Rochester's only studio where you can take care of your hair and your skin in one visit. Expert stylists, licensed estheticians — one appointment, total care.</p>
+    <div class="hero-btns">
+      <a href="tel:5087639331" class="btn btn-terra">📞 Book an Appointment</a>
+      <a href="#services" class="btn btn-ow">See Services</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item"><div class="trust-pip"></div>Licensed Esthetician</div>
+      <div class="trust-item"><div class="trust-pip"></div>Color Specialist</div>
+      <div class="trust-item"><div class="trust-pip"></div>Waxing & Facials</div>
+      <div class="trust-item"><div class="trust-pip"></div>Rochester, MA</div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="hero-card-title">Book an Appointment</div>
+    <div class="hero-card-sub">Call or fill out the form — we'll confirm your time.</div>
+    <form action="https://formspree.io/f/demo" method="POST">
+      <div class="form-row"><label>Your Name</label><input type="text" name="name" placeholder="Jane Smith" required></div>
+      <div class="form-row"><label>Phone Number</label><input type="tel" name="phone" placeholder="(508) 000-0000" required></div>
+      <div class="form-row"><label>Service</label>
+        <select name="service">
+          <option value="">What are you looking for?</option>
+          <option>Women's Haircut & Style</option><option>Men's Haircut</option>
+          <option>Color & Highlights</option><option>Balayage</option>
+          <option>Waxing</option><option>Facial</option>
+          <option>Body Treatment</option><option>Other / Not Sure</option>
+        </select>
+      </div>
+      <div class="form-row"><label>Anything to Know?</label><textarea name="message" placeholder="Tell us what you have in mind..."></textarea></div>
+      <button type="submit" class="btn btn-terra" style="width:100%;border-radius:8px;font-size:.95rem">Request Appointment →</button>
+      <div class="form-note">We'll reach out to confirm your time.</div>
+    </form>
+  </div>
+</div></div></section>
+
+<div class="tagline-strip"><div class="container"><p>"Your hair and your skin deserve the same expert care — in one place."</p></div></div>
+
+<div class="wave"><svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,25 C360,50 1080,0 1440,25 L1440,50 L0,50 Z" fill="#ffffff"/></svg></div>
+
+<section class="section-py" style="background:#fff" id="services"><div class="container">
+  <div class="section-tag">Services</div>
+  <h2 class="section-title">Hair & Body,<br><em>Done Right</em></h2>
+  <p class="section-body">From a fresh cut to a full facial — we handle it all under one roof so you can spend less time scheduling and more time feeling great.</p>
+  <div class="services-grid">
+    <div class="svc-card"><div class="svc-icon">✂️</div><div class="svc-name">Haircuts & Styling</div><p class="svc-desc">Women's, men's, and kids' cuts shaped to your face, lifestyle, and how much time you want to spend getting ready each morning.</p></div>
+    <div class="svc-card"><div class="svc-icon">🎨</div><div class="svc-name">Color & Highlights</div><p class="svc-desc">Single-process, partial, or full highlights — we stay current on color trends so your look always feels fresh and intentional.</p></div>
+    <div class="svc-card"><div class="svc-icon">🌅</div><div class="svc-name">Balayage</div><p class="svc-desc">Hand-painted, sun-kissed color that grows out beautifully. Low maintenance, high impact — the best of both worlds.</p></div>
+    <div class="svc-card"><div class="svc-icon">🧖</div><div class="svc-name">Waxing</div><p class="svc-desc">Brows, lip, chin, full face, and body waxing done precisely and comfortably. Clean results every time.</p></div>
+    <div class="svc-card"><div class="svc-icon">✨</div><div class="svc-name">Facials & Skincare</div><p class="svc-desc">Customized facials to address your specific skin concerns — from hydration and brightening to deep cleansing and anti-aging.</p></div>
+    <div class="svc-card"><div class="svc-icon">💅</div><div class="svc-name">Body Treatments</div><p class="svc-desc">Specialty body treatments and add-ons to round out your appointment. Ask us what's available for your needs.</p></div>
+  </div>
+</div></section>
+
+<div class="wave"><svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,25 C480,0 960,50 1440,25 L1440,50 L0,50 Z" fill="#f0ebe3"/></svg></div>
+
+<section class="about-bg section-py" id="about"><div class="container"><div class="about-grid">
+  <div class="about-portrait">💆‍♀️</div>
+  <div>
+    <div class="section-tag">About the Studio</div>
+    <h2 class="section-title">Rochester's <em>Beauty Studio</em></h2>
+    <p class="section-body" style="margin-bottom:20px">The Hair & Body Solution was built around a simple idea: you shouldn't need two appointments at two places to take care of yourself. Our studio offers professional hair and skincare services together — so you can walk out looking and feeling your best from head to toe.</p>
+    <p class="section-body" style="margin-bottom:28px">Located in Rochester, we serve the whole Tri-Town area. Our team is experienced, licensed, and genuinely passionate about helping every client feel taken care of.</p>
+    <div class="about-quote">"The kind of place where you can get your hair colored and a facial done in the same visit — and leave feeling completely refreshed."<cite>— Happy Client, Rochester MA</cite></div>
+  </div>
+</div></div></section>
+
+<div class="wave"><svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,25 C360,50 1080,0 1440,25 L1440,50 L0,50 Z" fill="#ffffff"/></svg></div>
+
+<section class="section-py" style="background:#fff" id="reviews"><div class="container">
+  <div class="section-tag">Client Love</div>
+  <h2 class="section-title">What Rochester<br><em>Is Saying</em></h2>
+  <div class="rev-grid">
+    <div class="rev-card"><div class="rev-stars">★★★★★</div><p class="rev-text">"Fantastic experience from start to finish. My hair looks amazing and I had a brow wax done too — saved me a whole extra trip. This place does it all!"</p><div class="rev-author">Google Reviewer</div><div class="rev-meta">Rochester, MA</div><div class="rev-src">⭐ Google Review</div></div>
+    <div class="rev-card"><div class="rev-stars">★★★★★</div><p class="rev-text">"Friendly, professional, and talented. My color came out exactly how I wanted it. I'll be coming back for facials too — love that I don't have to go anywhere else."</p><div class="rev-author">Happy Client</div><div class="rev-meta">Rochester, MA</div><div class="rev-src">⭐ Google Review</div></div>
+  </div>
+</div></section>
+
+<div class="wave"><svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,15 C480,50 960,0 1440,35 L1440,50 L0,50 Z" fill="#2c2424"/></svg></div>
+
+<section class="cta-sec"><div class="container">
+  <h2 class="cta-title">Ready to Look &<br><em>Feel Your Best?</em></h2>
+  <p class="cta-sub">Hair and body — handled. Call to book your appointment at Rochester's full-service studio.</p>
+  <div class="cta-btns">
+    <a href="tel:5087639331" class="btn btn-terra" style="font-size:1rem;padding:16px 36px">📞 (508) 763-9331</a>
+    <a href="#contact" class="btn btn-ow">Send a Message</a>
+  </div>
+</div></section>
+
+<div class="wave"><svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,35 C480,0 960,50 1440,15 L1440,0 L0,0 Z" fill="#2c2424"/></svg></div>
+
+<section class="contact-bg section-py" id="contact"><div class="container"><div class="contact-grid">
+  <div>
+    <div class="section-tag">Find Us</div>
+    <h2 class="section-title">Come See <em>Us</em></h2>
+    <p class="section-body" style="margin-bottom:32px">Located in Rochester — easy to reach from Marion, Mattapoisett, and Wareham. Call or fill out the form below.</p>
+    <div class="c-item"><div class="c-icon">📞</div><div><div class="c-label">Phone</div><div class="c-val">(508) 763-9331</div></div></div>
+    <div class="c-item"><div class="c-icon">📍</div><div><div class="c-label">Address</div><div class="c-val">565 Rounseville Rd, Unit 9<br>Rochester, MA 02770</div></div></div>
+    <div class="c-item"><div class="c-icon">🕐</div><div><div class="c-label">Hours</div><div class="c-val">By Appointment — Call to Book</div></div></div>
+    <div class="c-item"><div class="c-icon">🗺️</div><div><div class="c-label">Service Area</div><div class="c-val">Rochester, Marion, Mattapoisett<br>& the Tri-Town Area</div></div></div>
+  </div>
+  <div class="cf-box">
+    <div class="cf-title">Send Us a Message</div>
+    <div class="cf-sub">We'll get back to you to confirm your appointment.</div>
+    <form action="https://formspree.io/f/demo" method="POST">
+      <div class="form-row"><label>Full Name</label><input type="text" name="name" placeholder="Jane Smith" required></div>
+      <div class="form-row"><label>Phone</label><input type="tel" name="phone" placeholder="(508) 000-0000" required></div>
+      <div class="form-row"><label>Email (optional)</label><input type="email" name="email" placeholder="jane@email.com"></div>
+      <div class="form-row"><label>Service</label><select name="service"><option value="">Select...</option><option>Women's Haircut</option><option>Color & Highlights</option><option>Balayage</option><option>Waxing</option><option>Facial</option><option>Other</option></select></div>
+      <div class="form-row"><label>Message</label><textarea name="message" placeholder="Anything you'd like us to know..."></textarea></div>
+      <button type="submit" class="btn btn-terra" style="width:100%;border-radius:8px;font-size:.95rem">Send Message →</button>
+    </form>
+  </div>
+</div></div></section>
+
+<footer class="footer"><div class="container">
+  <div class="footer-ico">✂️</div>
+  <div class="footer-name"><em>The Hair</em> & Body Solution</div>
+  <div class="footer-div"></div>
+  <div class="footer-info">565 Rounseville Rd, Unit 9, Rochester, MA 02770 · (508) 763-9331<br>Serving Rochester, Marion, Mattapoisett & the Tri-Town</div>
+  <div class="footer-credit">Website by <a href="#">Harborbuilt Technical Services</a></div>
+</div></footer>
+</body>
+</html>
